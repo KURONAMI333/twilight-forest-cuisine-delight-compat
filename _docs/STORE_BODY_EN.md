@@ -19,6 +19,7 @@ Farmer's Delight, Cuisine Delight and The Twilight Forest are all required. Ther
 <p><img src="https://media.forgecdn.net/attachments/description/1537959/description_a7712950-22d2-40cb-94f6-b8edc51870b9.png" alt="" width="776" height="56"></p>
 
 All Rights Reserved. Free to include in any modpack, on any platform, monetised or not; no permission or credit needed. Redistributing this mod on its own or a modified copy needs written permission.
+Source code: https://github.com/KURONAMI333/twilight-forest-cuisine-delight-compat
 
 Farmer's Delight, Cuisine Delight and The Twilight Forest belong to their respective authors. This is an unofficial add-on, not affiliated with any of them.
 
