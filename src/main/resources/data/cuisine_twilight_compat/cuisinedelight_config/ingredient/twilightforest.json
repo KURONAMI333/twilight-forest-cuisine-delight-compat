@@ -6,8 +6,8 @@
       "ingredient": {
         "item": "twilightforest:raw_venison"
       },
-      "max_time": 240,
-      "min_time": 180,
+      "max_time": 360,
+      "min_time": 240,
       "nutrition": 10,
       "overcook_penalty": 0.5,
       "raw_penalty": 0.5,
@@ -20,9 +20,9 @@
       "ingredient": {
         "item": "twilightforest:raw_meef"
       },
-      "max_time": 240,
-      "min_time": 180,
-      "nutrition": 10,
+      "max_time": 360,
+      "min_time": 240,
+      "nutrition": 12,
       "overcook_penalty": 0.5,
       "raw_penalty": 0.5,
       "size": 3,
@@ -58,37 +58,37 @@
     },
     {
       "type": "MEAT",
-      "effects": [
-        {
-          "effect": "minecraft:regeneration",
-          "level": 1,
-          "time": 100
-        }
-      ],
+      "effects": [],
       "ingredient": {
         "item": "twilightforest:hydra_chop"
       },
-      "max_time": 150,
-      "min_time": 60,
-      "nutrition": 18,
-      "overcook_penalty": 0.3,
-      "raw_penalty": 0.0,
-      "size": 3,
-      "stir_time": 40
+      "max_time": 360,
+      "min_time": 0,
+      "nutrition": 30,
+      "overcook_penalty": 0.5,
+      "raw_penalty": 0.5,
+      "size": 6,
+      "stir_time": 80
     },
     {
       "type": "VEG",
-      "effects": [],
+      "effects": [
+        {
+          "effect": "minecraft:glowing",
+          "level": 0,
+          "time": 1200
+        }
+      ],
       "ingredient": {
         "item": "twilightforest:torchberries"
       },
-      "max_time": 80,
+      "max_time": 60,
       "min_time": 0,
       "nutrition": 4,
-      "overcook_penalty": 0.3,
-      "raw_penalty": 0.0,
+      "overcook_penalty": 0.5,
+      "raw_penalty": 0.5,
       "size": 1,
-      "stir_time": 60
+      "stir_time": 40
     },
     {
       "type": "VEG",
