@@ -1,4 +1,4 @@
-# Cuisine Delight & Twilight Forest Compat - neoforge.mods.toml
+# Twilight Forest & Cuisine Delight Compat - neoforge.mods.toml
 modLoader="javafml"
 loaderVersion="${loader_version_range}"
 license="${mod_license}"
@@ -8,7 +8,7 @@ version="${mod_version}"
 displayName="${mod_name}"
 logoFile="logo.png"
 authors="${mod_authors}"
-displayURL="https://www.curseforge.com/minecraft/mc-mods/cuisine-delight-twilight-forest-compat"
+displayURL="https://www.curseforge.com/minecraft/mc-mods/twilight-forest-cuisine-delight-compat"
 description='''
 ${mod_description}
 '''
