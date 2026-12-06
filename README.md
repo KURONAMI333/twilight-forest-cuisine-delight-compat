@@ -1,7 +1,7 @@
 # Cuisine Delight & Twilight Forest Compat
 
 Twilight Forest meats and berries can go into the Cuisine Delight skillet:
-raw venison and raw meef cook into their steaks on the skillet, cooked venison
+raw venison and raw meef show as their steaks on the skillet as they cook, cooked venison
 and cooked meef and the hydra chop join as meat ingredients, and all nine
 Twilight Forest berries join as fruit/vegetable ingredients. Data-only:
 14 ingredient entries and 2 transforms, no blocks or items.
